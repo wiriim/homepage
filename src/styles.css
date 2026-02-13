@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Google Sans", sans-serif;
+}
+
+body{
+    display: grid;
+    grid-template-rows: auto auto auto;
+}
+
+header{
+    border: 1px solid red;
+    min-height: 400px;
+    padding: 2rem;
+}
+
+main{
+    border: 1px solid green;
+    min-height: 700px;
+    padding: 2rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer{
+    border: 1px solid blue;
+    min-height: 400px;
+    padding: 2rem;
+}
+
+section{
+    border: 1px solid peru;
+    padding: 1rem;
+}
+
+section .container{
+    margin: 10px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+article{
+    min-width: 250px;
+    max-width: 400px;
+    min-height: 300px;
+    border: 1px solid yellowgreen;
+}
